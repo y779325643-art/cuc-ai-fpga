@@ -27,11 +27,10 @@ machine contracts live with their owning projects, completed run evidence lives
 under `reports/`, and retained superseded specifications are indexed under
 [`specs/superseded/`](specs/superseded/README.md).
 
-## Active Route and Historical Records
+## Paper-1 Worktree
 
 The active local `develop` checkout follows [Paper-1 / PC 2.1](routes/paper1-ai.md).
-See [WORKTREE.md](../WORKTREE.md) for the checkout and the [route index](routes/README.md)
-for the historical generated-testbench reliability study and its separate evidence.
+See the [worktree guide](routes/README.md) for the checkout and local setup.
 
 ## Start Here
 

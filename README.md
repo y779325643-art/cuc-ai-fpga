@@ -27,10 +27,9 @@ requirement
 
 ## Paper-1 Worktree
 
-[WORKTREE.md](WORKTREE.md) identifies the active local `develop` checkout.
 [Paper-1 / PC 2.1](docs/routes/paper1-ai.md) is the FPGA project-generation
-route. The [route index](docs/routes/README.md) also links to historical records
-of the independent generated-testbench reliability study.
+route. See the [Paper-1 worktree guide](docs/routes/README.md) for the active
+`develop` checkout and local setup.
 
 ## Current Research Plan
 

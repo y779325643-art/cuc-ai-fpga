@@ -4,7 +4,7 @@ _从要改变的行为出发，找到最小修改面和能检验它的证据。_
 
 ## 🧭 开始修改前
 
-先读 [WORKTREE.md](../../WORKTREE.md)，确认当前路线，再检查分支与既有修改：
+先读 [Paper-1 工作区指南](../routes/README.md)，再检查分支和已有改动。
 
 ```powershell
 git branch --show-current

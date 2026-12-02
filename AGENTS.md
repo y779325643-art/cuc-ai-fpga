@@ -6,7 +6,7 @@ SR2FPGA turns natural-language hardware requirements into coherent multi-file FP
 
 ## Start
 
-- Check `git status`, the branch, and [WORKTREE.md](WORKTREE.md) before editing. The local `develop` worktree is the active Paper-1 checkout. See the [route index](docs/routes/README.md) for the current entry point and historical records.
+- Check `git status` and the branch before editing. The [Paper-1 worktree guide](docs/routes/README.md) records the active checkout and local setup.
 - Locate files and owners through the [documentation index](docs/README.md); find commands in the owning README or the [current command reference](docs/current-status.md#current-commands). Read only what can change the current decision.
 - Research semantics: [paper1-v2.3 amendment](docs/specs/2026-10-28-sr2fpga-paper1-llm-case-amendment-v2.3.zh.md) with the [v2.2 base plan](docs/specs/2026-09-15-sr2fpga-paper1-research-plan-v2.2.zh.md). Chinese-authoritative, **not frozen**; implementation and local development validation are authorized, official experiments are not. Skip this unless the task touches research meaning, metrics, or evidence.
 

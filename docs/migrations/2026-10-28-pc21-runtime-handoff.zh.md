@@ -30,7 +30,7 @@
 | 当前 PC | `sr2fpga-pc-2.1` |
 | 研究状态 | 已采纳、未冻结，正式实验未授权 |
 
-开始先读 [AGENTS.md](../../AGENTS.md)、[WORKTREE.md](../../WORKTREE.md)、[两路线索引](../routes/README.md)，核对 cwd/branch/revision 和 staged/unstaged/untracked。路线 B 位于同级 `cuc-ai-fpga-tb`，不属于本任务。
+当时的交接要求核对目录、分支、提交和未提交改动。路线 B 当时位于同级 `cuc-ai-fpga-tb`。当前配置见 [Paper-1 工作区指南](../routes/README.md)。
 
 当前研究权威是 [v2.3 LLM case amendment](../specs/2026-10-28-sr2fpga-paper1-llm-case-amendment-v2.3.zh.md) 与 [v2.2 基础计划](../specs/2026-09-15-sr2fpga-paper1-research-plan-v2.2.zh.md)。[架构规范 v2.1](../specs/2026-09-15-sr2fpga-paper1-code-architecture-development-spec-v2.1.zh.md) 描述目标，不等同当前实现。当前能力从代码和对应证据核实；长状态页中保留的旧迁移段落只覆盖其原日期与范围。
 
@@ -147,4 +147,4 @@ Windows注意：Yosys曾打不开270字符的实际存在路径，现composition
 
 ## 7 给下个会话的启动提示
 
-> 先读当前仓库的 AGENTS.md、WORKTREE.md 和 docs/migrations/2026-10-28-pc21-runtime-handoff.zh.md，确认仍在路线A的 codex/paper1-ai。保留全部既有staged/unstaged/untracked与历史run。PC2.1六方法开发实现和842项核验已完成，真实模型请求及正式实验均为0。Docker只是所选隔离后端，不是论文必需；不要自行安装或解除正式gate。先核对交接中的当前证据与未验证项，再根据我接下来指定的目标继续工作。
+> 当时的交接要求确认 `codex/paper1-ai` 分支，保留既有改动、历史运行和正式运行的准入检查。该时点记录了 PC 2.1 六方法开发实现和 842 项核验，真实模型请求及正式实验均为 0。Docker 是当时选用的隔离后端。后续工作须先核对证据与未验证项。

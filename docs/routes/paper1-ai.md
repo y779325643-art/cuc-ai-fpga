@@ -2,7 +2,7 @@
 
 2026-10-28 起，当前任务总体遵循 [Paper 1 v2.3 LLM 案例修订](../specs/2026-10-28-sr2fpga-paper1-llm-case-amendment-v2.3.zh.md)：量化 QKV 投影、KV cache decode attention、门控 FFN。方法与评测规则继承 v2.2，正式实验仍未授权。可执行固定开发入口见 [LLM case guide](../../agent/src/sr2fpga_agent/tasks/README.md)。下方 v2.2 案例与整理时点说明保留历史范围。
 
-工作区为 `cuc-ai-fpga`，本地分支为 `develop`。先核对根部 [WORKTREE.md](../../WORKTREE.md) 与 `git branch --show-current`。
+工作区为 `cuc-ai-fpga`，本地分支为 `develop`。本地配置和分支核对命令见 [Paper-1 工作区指南](README.md)。
 
 ## 目标与当前入口
 
@@ -26,4 +26,4 @@
 
 下一步从迁移记录中选择明确的未完成切片，完成实现及其轻量开发验证。本次整理没有替换研究计划、启动实验或改变评价语义。
 
-运行产物继续进入本 worktree 的 `artifacts/`。新的一般运行可使用 `artifacts/paper1-ai/<run-id>/`；已有协议和历史运行目录保持原样。路线 B 的入口见 [TB 可靠性](tb-reliability.md)。
+一般运行产物写入 `artifacts/paper1-ai/<run-id>/`。已由协议绑定的历史运行继续使用原路径。

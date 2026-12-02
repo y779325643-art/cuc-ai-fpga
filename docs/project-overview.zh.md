@@ -8,7 +8,7 @@ _面向新成员的中文总览，基于 2026 年 11 月 17 日路线 A 工作�
 
 SR2FPGA 是一个面向现场可编程门阵列（Field-Programmable Gate Array，FPGA）的工程生成与评估研究项目。它从自然语言硬件需求出发，将顶层接口、数据格式、时序协议和数值规则整理成可核验的输入，再让模型生成寄存器传输级（Register-Transfer Level，RTL）实现和工程清单。工程可以包含多个 RTL 文件及模块，由可信工具链统一加载、仿真和综合，并把结果绑定到具体的候选版本。
 
-路线 A（Paper-1）研究工程契约能否帮助模型遵守跨模块约束、确定性构建能否减少工程结构错误，以及预算内的公开反馈修复能否改善端到端结果。当前研究对象是三个大语言模型（Large Language Model，LLM）推理子系统。早期并行的路线 B 研究 AI 生成的测试台对已暴露 RTL 语义违例的漏报，其协议、评估数据和结果保留在历史记录中。详见 [路线索引](routes/README.md)、[Paper-1 v2.3 修订](specs/2026-10-28-sr2fpga-paper1-llm-case-amendment-v2.3.zh.md)及其 [v2.2 基础计划](specs/2026-09-15-sr2fpga-paper1-research-plan-v2.2.zh.md)。
+路线 A（Paper-1）研究工程契约能否帮助模型遵守跨模块约束、确定性构建能否减少工程结构错误，以及预算内的公开反馈修复能否改善端到端结果。当前研究对象是三个大语言模型（Large Language Model，LLM）推理子系统。详见 [路线索引](routes/README.md)、[Paper-1 v2.3 修订](specs/2026-10-28-sr2fpga-paper1-llm-case-amendment-v2.3.zh.md)及其 [v2.2 基础计划](specs/2026-09-15-sr2fpga-paper1-research-plan-v2.2.zh.md)。
 
 ## 🏗️ 整体架构与数据流
 
